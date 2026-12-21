@@ -48,3 +48,19 @@ class BoardTests(unittest.TestCase):
             self.b.award("a", "two", "o")
         self.assertEqual(self.b.awards, {"one": "o"})
         self.assertEqual(len(self.b.events), 5)
+
+
+class DistributionTests(unittest.TestCase):
+    def test_parity(self):
+        from distribution import breakdown
+        for row in breakdown(0):
+            self.assertEqual(row[2], row[6])
+
+    def test_trace(self):
+        from nexus import run
+        for policy in ("traditional", "nexus"):
+            trace = {}
+            result = run(mode=policy, trace=trace)
+            self.assertEqual(result, run(mode=policy))
+            self.assertEqual(sum(v[1] for v in trace.values()),
+                             result["fulfilled"] * 2 + result["ending_inventory"])

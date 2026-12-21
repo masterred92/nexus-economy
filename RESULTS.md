@@ -17,3 +17,9 @@ Fit a single shipments-to-prior-orders ratio on 59 monthly pairs ending December
 ## Open research
 
 Estimate qualification delays and per-award costs by firm size. Track median and tail delays, share of orders won by smaller suppliers, and supplier concentration. A higher aggregate fill rate could mask losses for individual groups. Obtain direct purchasing evidence before using any numerical priors. BEA sector mappings, freight costs and independent validation of switching behaviour remain outstanding.
+
+## Which suppliers gained volume?
+
+Run `python distribution.py` to reproduce [paired supplier outcomes](distribution.csv). The split at 100 is the midpoint of assumed monthly capacity. These are synthetic capacity groups, with no employee, financing or market-share classification. Across the same 300 seeds, compare each qualified supplier with itself over six months, including idle suppliers. Count upstream and downstream units at their respective firms. Volume is distinct from profit and final output.
+
+With a one-month traditional delay, 608 of 2,377 lower-capacity supplier observations lost volume and 558 gained. The mean rose by one unit while the median was unchanged. For higher capacity, 700 of 2,432 lost and 561 gained. The mean rose by 0.47 units and the median was unchanged. Equal access produced zero changes. Suppliers in the same run share shocks and compete. These counts cannot establish real SME disadvantage or a causal effect of financing.

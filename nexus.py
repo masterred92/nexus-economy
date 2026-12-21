@@ -21,7 +21,7 @@ def load_history(path=DATA):
         rows = list(csv.DictReader(f))
     return [(r["month"], float(r["production_index"]), float(r["new_orders_musd"])) for r in rows]
 
-def run(seed=42, mode="nexus", switch_delay=1, overhead=2.0, history=None):
+def run(seed=42, mode="nexus", switch_delay=1, overhead=2.0, history=None, trace=None):
     """Both modes see the same synthetic firms and monthly shock sequence.
     Units are synthetic composite goods; historical indices scale scenario
     demand/capacity, not physical quantities. Monthly retrospective replay.
@@ -35,6 +35,8 @@ def run(seed=42, mode="nexus", switch_delay=1, overhead=2.0, history=None):
     suppliers = [Supplier(i, rng.randint(65, 135), rng.uniform(12, 25),
                           rng.uniform(.85, .99), rng.random() > .12)
                  for i in range(18)]
+    if trace is not None:
+        trace.update({s.id: [s.capacity, 0, 0] for s in suppliers if s.qualified})
     # Two tiers, each finished good consumes one upstream input.
     tiers = [suppliers[:9], suppliers[9:]]
     established = [set(s.id for s in tier if s.qualified and s.id % 3 != 0)
@@ -64,6 +66,9 @@ def run(seed=42, mode="nexus", switch_delay=1, overhead=2.0, history=None):
                 take = min(quantity - purchased, avail[s.id])
                 if take <= 0:
                     continue
+                if trace is not None:
+                    trace[s.id][1] += take
+                    trace[s.id][2] += 1
                 purchased += take
                 cost += take * s.cost
                 awards += 1

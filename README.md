@@ -53,3 +53,5 @@ MIT for project code. External datasets retain their source terms. Record any ad
 
 - Run `python research.py` to verify the extended extracts, score 72 held-out months and replicate the sensitivity grid. See [results and limitations](RESULTS.md). The original simulator still uses six months.
 - Run `python exchange.py` for an offline example of a funded parent task, nested CPU request, voluntary offer and award. All budgets are simulated. Only leaf tasks can be awarded. Parent budgets limit their children. Identity and evidence are assumed, logs are in memory, and there are no payments or remote jobs. Use the GitHub forms above for real volunteer offers.
+
+Run `python distribution.py` to see the volume gained and lost by individual simulated suppliers, grouped by capacity.
