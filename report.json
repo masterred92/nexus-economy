@@ -1,0 +1,315 @@
+{
+  "shipment_benchmark": {
+    "months": 72,
+    "orders_lag_mae_musd": 11049.73,
+    "persistence_mae_musd": 6680.15
+  },
+  "experiments": [
+    {
+      "runs": 100,
+      "seed": 42,
+      "switch_delay": 0,
+      "nexus_overhead": 2,
+      "traditional_overhead": 2,
+      "traditional": {
+        "mean_fill_rate": 0.99735,
+        "aggregate_cost_per_fulfilled": 33.93,
+        "mean_ending_backlog": 7.33
+      },
+      "nexus": {
+        "mean_fill_rate": 0.99735,
+        "aggregate_cost_per_fulfilled": 33.93,
+        "mean_ending_backlog": 7.33
+      }
+    },
+    {
+      "runs": 100,
+      "seed": 42,
+      "switch_delay": 0,
+      "nexus_overhead": 50,
+      "traditional_overhead": 2,
+      "traditional": {
+        "mean_fill_rate": 0.99735,
+        "aggregate_cost_per_fulfilled": 33.93,
+        "mean_ending_backlog": 7.33
+      },
+      "nexus": {
+        "mean_fill_rate": 0.99735,
+        "aggregate_cost_per_fulfilled": 35.09,
+        "mean_ending_backlog": 7.33
+      }
+    },
+    {
+      "runs": 100,
+      "seed": 42,
+      "switch_delay": 1,
+      "nexus_overhead": 2,
+      "traditional_overhead": 2,
+      "traditional": {
+        "mean_fill_rate": 0.99545,
+        "aggregate_cost_per_fulfilled": 34.56,
+        "mean_ending_backlog": 12.57
+      },
+      "nexus": {
+        "mean_fill_rate": 0.99735,
+        "aggregate_cost_per_fulfilled": 33.93,
+        "mean_ending_backlog": 7.33
+      }
+    },
+    {
+      "runs": 100,
+      "seed": 42,
+      "switch_delay": 1,
+      "nexus_overhead": 50,
+      "traditional_overhead": 2,
+      "traditional": {
+        "mean_fill_rate": 0.99545,
+        "aggregate_cost_per_fulfilled": 34.56,
+        "mean_ending_backlog": 12.57
+      },
+      "nexus": {
+        "mean_fill_rate": 0.99735,
+        "aggregate_cost_per_fulfilled": 35.09,
+        "mean_ending_backlog": 7.33
+      }
+    },
+    {
+      "runs": 100,
+      "seed": 42,
+      "switch_delay": 3,
+      "nexus_overhead": 2,
+      "traditional_overhead": 2,
+      "traditional": {
+        "mean_fill_rate": 0.97942,
+        "aggregate_cost_per_fulfilled": 35.71,
+        "mean_ending_backlog": 56.87
+      },
+      "nexus": {
+        "mean_fill_rate": 0.99735,
+        "aggregate_cost_per_fulfilled": 33.93,
+        "mean_ending_backlog": 7.33
+      }
+    },
+    {
+      "runs": 100,
+      "seed": 42,
+      "switch_delay": 3,
+      "nexus_overhead": 50,
+      "traditional_overhead": 2,
+      "traditional": {
+        "mean_fill_rate": 0.97942,
+        "aggregate_cost_per_fulfilled": 35.71,
+        "mean_ending_backlog": 56.87
+      },
+      "nexus": {
+        "mean_fill_rate": 0.99735,
+        "aggregate_cost_per_fulfilled": 35.09,
+        "mean_ending_backlog": 7.33
+      }
+    },
+    {
+      "runs": 100,
+      "seed": 1042,
+      "switch_delay": 0,
+      "nexus_overhead": 2,
+      "traditional_overhead": 2,
+      "traditional": {
+        "mean_fill_rate": 0.99526,
+        "aggregate_cost_per_fulfilled": 33.77,
+        "mean_ending_backlog": 13.1
+      },
+      "nexus": {
+        "mean_fill_rate": 0.99526,
+        "aggregate_cost_per_fulfilled": 33.77,
+        "mean_ending_backlog": 13.1
+      }
+    },
+    {
+      "runs": 100,
+      "seed": 1042,
+      "switch_delay": 0,
+      "nexus_overhead": 50,
+      "traditional_overhead": 2,
+      "traditional": {
+        "mean_fill_rate": 0.99526,
+        "aggregate_cost_per_fulfilled": 33.77,
+        "mean_ending_backlog": 13.1
+      },
+      "nexus": {
+        "mean_fill_rate": 0.99526,
+        "aggregate_cost_per_fulfilled": 34.92,
+        "mean_ending_backlog": 13.1
+      }
+    },
+    {
+      "runs": 100,
+      "seed": 1042,
+      "switch_delay": 1,
+      "nexus_overhead": 2,
+      "traditional_overhead": 2,
+      "traditional": {
+        "mean_fill_rate": 0.99243,
+        "aggregate_cost_per_fulfilled": 34.33,
+        "mean_ending_backlog": 20.91
+      },
+      "nexus": {
+        "mean_fill_rate": 0.99526,
+        "aggregate_cost_per_fulfilled": 33.77,
+        "mean_ending_backlog": 13.1
+      }
+    },
+    {
+      "runs": 100,
+      "seed": 1042,
+      "switch_delay": 1,
+      "nexus_overhead": 50,
+      "traditional_overhead": 2,
+      "traditional": {
+        "mean_fill_rate": 0.99243,
+        "aggregate_cost_per_fulfilled": 34.33,
+        "mean_ending_backlog": 20.91
+      },
+      "nexus": {
+        "mean_fill_rate": 0.99526,
+        "aggregate_cost_per_fulfilled": 34.92,
+        "mean_ending_backlog": 13.1
+      }
+    },
+    {
+      "runs": 100,
+      "seed": 1042,
+      "switch_delay": 3,
+      "nexus_overhead": 2,
+      "traditional_overhead": 2,
+      "traditional": {
+        "mean_fill_rate": 0.97149,
+        "aggregate_cost_per_fulfilled": 35.33,
+        "mean_ending_backlog": 78.79
+      },
+      "nexus": {
+        "mean_fill_rate": 0.99526,
+        "aggregate_cost_per_fulfilled": 33.77,
+        "mean_ending_backlog": 13.1
+      }
+    },
+    {
+      "runs": 100,
+      "seed": 1042,
+      "switch_delay": 3,
+      "nexus_overhead": 50,
+      "traditional_overhead": 2,
+      "traditional": {
+        "mean_fill_rate": 0.97149,
+        "aggregate_cost_per_fulfilled": 35.33,
+        "mean_ending_backlog": 78.79
+      },
+      "nexus": {
+        "mean_fill_rate": 0.99526,
+        "aggregate_cost_per_fulfilled": 34.92,
+        "mean_ending_backlog": 13.1
+      }
+    },
+    {
+      "runs": 100,
+      "seed": 2042,
+      "switch_delay": 0,
+      "nexus_overhead": 2,
+      "traditional_overhead": 2,
+      "traditional": {
+        "mean_fill_rate": 0.99396,
+        "aggregate_cost_per_fulfilled": 33.6,
+        "mean_ending_backlog": 16.69
+      },
+      "nexus": {
+        "mean_fill_rate": 0.99396,
+        "aggregate_cost_per_fulfilled": 33.6,
+        "mean_ending_backlog": 16.69
+      }
+    },
+    {
+      "runs": 100,
+      "seed": 2042,
+      "switch_delay": 0,
+      "nexus_overhead": 50,
+      "traditional_overhead": 2,
+      "traditional": {
+        "mean_fill_rate": 0.99396,
+        "aggregate_cost_per_fulfilled": 33.6,
+        "mean_ending_backlog": 16.69
+      },
+      "nexus": {
+        "mean_fill_rate": 0.99396,
+        "aggregate_cost_per_fulfilled": 34.75,
+        "mean_ending_backlog": 16.69
+      }
+    },
+    {
+      "runs": 100,
+      "seed": 2042,
+      "switch_delay": 1,
+      "nexus_overhead": 2,
+      "traditional_overhead": 2,
+      "traditional": {
+        "mean_fill_rate": 0.99186,
+        "aggregate_cost_per_fulfilled": 34.19,
+        "mean_ending_backlog": 22.5
+      },
+      "nexus": {
+        "mean_fill_rate": 0.99396,
+        "aggregate_cost_per_fulfilled": 33.6,
+        "mean_ending_backlog": 16.69
+      }
+    },
+    {
+      "runs": 100,
+      "seed": 2042,
+      "switch_delay": 1,
+      "nexus_overhead": 50,
+      "traditional_overhead": 2,
+      "traditional": {
+        "mean_fill_rate": 0.99186,
+        "aggregate_cost_per_fulfilled": 34.19,
+        "mean_ending_backlog": 22.5
+      },
+      "nexus": {
+        "mean_fill_rate": 0.99396,
+        "aggregate_cost_per_fulfilled": 34.75,
+        "mean_ending_backlog": 16.69
+      }
+    },
+    {
+      "runs": 100,
+      "seed": 2042,
+      "switch_delay": 3,
+      "nexus_overhead": 2,
+      "traditional_overhead": 2,
+      "traditional": {
+        "mean_fill_rate": 0.97556,
+        "aggregate_cost_per_fulfilled": 35.32,
+        "mean_ending_backlog": 67.54
+      },
+      "nexus": {
+        "mean_fill_rate": 0.99396,
+        "aggregate_cost_per_fulfilled": 33.6,
+        "mean_ending_backlog": 16.69
+      }
+    },
+    {
+      "runs": 100,
+      "seed": 2042,
+      "switch_delay": 3,
+      "nexus_overhead": 50,
+      "traditional_overhead": 2,
+      "traditional": {
+        "mean_fill_rate": 0.97556,
+        "aggregate_cost_per_fulfilled": 35.32,
+        "mean_ending_backlog": 67.54
+      },
+      "nexus": {
+        "mean_fill_rate": 0.99396,
+        "aggregate_cost_per_fulfilled": 34.75,
+        "mean_ending_backlog": 16.69
+      }
+    }
+  ]
+}
