@@ -28,7 +28,7 @@ def limits(caps, weight):
     return lines
 
 
-def simulate(seed, pool, weight, delay, scaled=False):
+def simulate(seed, pool, weight, delay, scaled=False, *, load_pct=None):
     rng = Random(seed)
     caps = [rng.randint(65, 135) for _ in range(9)][:pool]
     prices = [rng.randint(110, 130) for _ in range(9)][:pool]
@@ -37,14 +37,20 @@ def simulate(seed, pool, weight, delay, scaled=False):
     net = [100 * c for c in caps]
     sales = [0] * pool
     receipts = [[0] * pool for _ in range(len(HISTORY) + delay)]
+    base = 520 * (pool / 9 if scaled else 1)
+    if load_pct is not None:
+        if scaled or not 1 <= load_pct <= 200:
+            raise ValueError("Specify a physical load from 1 to 200 percent alone")
+        base = sum(caps) * load_pct / 100
     total = 0
     for t, (_, p, d) in enumerate(HISTORY):
-        left = round(520 * (pool / 9 if scaled else 1) * d / HISTORY[0][2])
+        left = round(base * d / HISTORY[0][2])
         total += left
         for i in sorted(range(pool), key=prices.__getitem__):
             net[i] += receipts[t][i]
             units = min(left, round(caps[i] * p / HISTORY[0][1]),
                         (net[i] + lines[i]) // 100)
+            assert 0 <= units <= min(left, round(caps[i] * p / HISTORY[0][1]))
             net[i] -= units * 100
             receipts[t + delay][i] += prices[i] * units
             sales[i] += units
