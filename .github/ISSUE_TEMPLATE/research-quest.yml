@@ -1,0 +1,22 @@
+name: Propose a research quest
+description: Propose a testable task with explicit scope and acceptance criteria.
+title: "[Quest] "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Hypothesis and scope
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Data sources, assumptions and resource requirements
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Completion and replication criteria
+    validations:
+      required: true

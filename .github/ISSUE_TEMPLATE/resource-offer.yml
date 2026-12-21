@@ -1,0 +1,32 @@
+name: Offer a resource
+description: Volunteer time, expertise, public data, or local compute for a bounded research quest.
+title: "[Resource] "
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Resource type
+      options: [Research, Development, Economics, Manufacturing expertise, Logistics expertise, Public dataset, Local compute, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: What can you offer?
+      description: Describe capacity, availability, relevant skills or public dataset URL. No secrets, addresses, financial or personal data.
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Limits and conditions
+      description: Time, CPU hours, memory budget, license or other constraints. No remote access details.
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Offer conditions
+      options:
+        - label: This is a voluntary, non-binding offer. I retain control of my resources and will not publish sensitive information.
+          required: true
